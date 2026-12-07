@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabriel Madichie | Software Engineer & Enterprise Architect</title>
-<meta name="description" content="Gabriel Madichie is a software engineer and enterprise architect building secure fintech backends and API-first systems.">
+<meta name="description" content="Gabriel Madichie is an enterprise architect and software engineer building secure, scalable software for shipping, fintech, edutech and oil and gas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -51,6 +51,8 @@ h3{font-size:1.35rem}
 .case dl{margin:0}
 .case dt{font-family:var(--display);font-weight:700;margin-top:1rem;color:var(--teal)}
 .case dd{margin:.15rem 0 0}
+.case ul{margin:.4rem 0 0;padding-left:1.25rem}
+.case li{margin:.25rem 0}
 .posts{list-style:none;padding:0;margin:0;max-width:46rem}
 .posts li{padding:1rem 0;border-bottom:1px solid var(--line)}
 .posts a{font-family:var(--display);font-size:1.2rem;font-weight:500}
@@ -89,9 +91,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
 <section id="top">
   <div class="wrap hero">
     <div>
-      <h1>I design and build systems that move money safely.</h1>
-      <p class="lead">Software engineer and enterprise architect. I work on fintech backends, payment flows, and API-first integrations.</p>
-      <p><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="https://linktr.ee/your-handle">Resume</a></p>
+      <h1>I build software for various industries: shipping, fintech, edutech, oil and gas.</h1>
+      <p class="lead">Enterprise Architect, Software Engineer and Flutter/.NET MAUI developer (iOS and Android). My maritime and supply chain roots shape how I design corporate systems that scale and stay secure.</p>
+      <p><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="https://www.linkedin.com/in/gabriel13/">LinkedIn</a></p>
     </div>
     <!-- Small architecture sketch: the kind of system I design -->
     <div class="diagram">
@@ -128,24 +130,40 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
         <a class="btn" href="https://github.com/GarbyX/fintech-backend-nodejs">View source on GitHub</a>
       </article>
 
-      <!-- EDIT: three placeholder projects. Change the title, text, tags and link. -->
-      <article class="project small">
-        <h3>Project two</h3>
-        <p>One or two sentences: what problem it solves and your role.</p>
-        <ul class="tags" aria-label="Technologies"><li>Tech</li><li>Tech</li></ul>
-        <a href="https://github.com/GarbyX">View on GitHub</a>
+      
+      <article class="project">
+        <h3>Lagos Port Cargo Pipeline</h3>
+        <p>A real-time vessel tracking and multimodal logistics dashboard for Apapa and Tin Can Island ports in Lagos. It shows vessels by berth stage, delay holds, live cargo discharge in TEU, and a harbor map, with data from Firestore, Supabase and a live WebSocket feed. It draws on my earlier career in maritime operations and supply chain.</p>
+        <ul class="tags" aria-label="Technologies">
+          <li>Firestore</li>
+          <li>Supabase</li>
+          <li>WebSockets</li>
+          <li>Vercel</li>
+          <!-- EDIT: add your frontend framework and anything else you used -->
+        </ul>
+        <a class="btn" href="https://lagos-port-cargo-manager.vercel.app/">View live demo</a>
+        <!-- EDIT: add a "View source" link here if the repo is public -->
       </article>
-      <article class="project small">
-        <h3>Project three</h3>
-        <p>One or two sentences: what problem it solves and your role.</p>
-        <ul class="tags" aria-label="Technologies"><li>Tech</li><li>Tech</li></ul>
-        <a href="https://github.com/GarbyX">View on GitHub</a>
+      <article class="project">
+        <h3>NIMIS: Maritime Intelligence &amp; Administration System</h3>
+        <p>A command-center system for Nigeria's maritime domain: maritime domain awareness, automated cabotage and CVFF administration, STCW seafarer verification, ship registry, ISPS/PSC, and MRCC search and rescue incident management.</p>
+        <!-- EDIT: say whether this is a concept, demo or client build, and add tags -->
+        <ul class="tags" aria-label="Technologies"><li>Maritime</li><li>Public sector</li></ul>
+        <a class="btn" href="https://imias.vercel.app/">View live demo</a>
       </article>
+
       <article class="project small">
-        <h3>Project four</h3>
-        <p>One or two sentences: what problem it solves and your role.</p>
-        <ul class="tags" aria-label="Technologies"><li>Tech</li><li>Tech</li></ul>
-        <a href="https://github.com/GarbyX">View on GitHub</a>
+        <h3>Payments Journey Guide</h3>
+        <p>An interactive explainer of how card and bank payments move from clearing to settlement to reconciliation.</p>
+        <ul class="tags" aria-label="Technologies"><li>Fintech</li><li>Education</li></ul>
+        <a href="https://payments-infomatic.vercel.app/">View live demo</a>
+      </article>
+
+      <article class="project small">
+        <h3>Stratos: School Curriculum &amp; Exam Prep</h3>
+        <p>Helps Nigerian secondary schools digitize their own curriculum materials, with optional content updates and premium NERDC compliance subscriptions.</p>
+        <ul class="tags" aria-label="Technologies"><li>Edutech</li><li>SaaS</li></ul>
+        <a href="https://stratos-amber-kappa.vercel.app/">View live demo</a>
       </article>
     </div>
   </div>
@@ -154,13 +172,35 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
 <section id="case-study">
   <div class="wrap">
     <h2>Case study</h2>
-    <!-- EDIT: pick one LinkedIn post or project and fill in each answer in your own words -->
     <div class="case">
-      <h3>Project or post title</h3>
+      <h3>Securing high-frequency inter-bank APIs against replay attacks and payload tampering</h3>
+      <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7503843703770443776/">Read the original post on LinkedIn</a></p>
       <dl>
-        <dt>The problem</dt><dd>What was broken, slow, or missing, and for whom?</dd>
-        <dt>What I did</dt><dd>Your role and the main design decisions.</dd>
-        <dt>The result</dt><dd>What changed afterwards. Use real numbers if you can share them.</dd>
+        <dt>The problem</dt>
+        <dd>For high-value, cross-institution REST endpoints, basic OAuth2 tokens are not enough. You need cryptographically verifiable, end-to-end data integrity and strict non-repudiation. This is a zero-trust request validation pipeline that eliminates replay attacks and tampering at scale.</dd>
+
+        <dt>The challenge</dt>
+        <dd>High-frequency financial transactions are exposed to three threats:
+          <ul>
+            <li><strong>Payload tampering:</strong> man-in-the-middle manipulation of high-value data in transit.</li>
+            <li><strong>Replay attacks:</strong> intercepted requests re-submitted to drain accounts or duplicate transfers.</li>
+            <li><strong>Key compromise:</strong> static signing keys are a long-term security liability.</li>
+          </ul>
+        </dd>
+
+        <dt>The architecture</dt>
+        <dd>
+          <ul>
+            <li><strong>Dynamic HMAC-SHA256 payload signing:</strong> clients build a canonical string from HTTP method, URI, timestamp, nonce and payload hash, sign it with a shared secret, and send it in the <code>X-Signature</code>, <code>X-Timestamp</code> and <code>X-Nonce</code> headers.</li>
+            <li><strong>Custom Spring Security filter pipeline:</strong> placed upstream of payload deserialization, so malicious requests are rejected at the edge.</li>
+            <li><strong>Replay guard:</strong> request timestamps must fall inside a strict 300-second drift window, and nonces are tracked in a distributed cache to prevent re-execution.</li>
+            <li><strong>Hash verification:</strong> the HMAC digest is re-computed over the raw input stream to verify payload authenticity.</li>
+            <li><strong>Automated key rotation:</strong> an <code>X-Key-Version</code> header lets active signing keys switch without downtime or breaking active API clients.</li>
+          </ul>
+        </dd>
+
+        <dt>The result</dt>
+        <dd>Moving from transport-layer security to payload-level cryptographic signatures gives guaranteed end-to-end data integrity and non-repudiation for high-value inter-bank API integrations, without sacrificing latency on high-frequency endpoints.</dd>
       </dl>
     </div>
   </div>
@@ -173,17 +213,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
       <li><a href="https://dev.to/garbyx/scalable-and-resilient-software-architecture-on-aws-38g9">Scalable and Resilient Software Architecture on AWS</a><small>dev.to, February 2024</small></li>
       <li><a href="https://dev.to/garbyx/a-comprehensive-guide-to-aws-ec2-getting-started-best-practices-and-advanced-tips-n20">A Comprehensive Guide to AWS EC2: Getting Started, Best Practices, and Advanced Tips</a><small>dev.to, January 2024</small></li>
     </ul>
-    <p>More at <a href="https://dev.to/garbyx">dev.to/garbyx</a> and <a href="https://hashnode.com/@your-handle">Hashnode</a>.</p>
+    <p>More at <a href="https://dev.to/garbyx">dev.to/garbyx</a> and <a href="https://garby.hashnode.dev/">garby.hashnode.dev</a>.</p>
   </div>
 </section>
 
 <section id="skills">
   <div class="wrap">
-    <h2>What I do</h2>
+    <h2>Technical skills</h2>
     <div class="skills">
-      <div><h3>Enterprise architecture</h3><p>Technical design documents, integration patterns, and API-first platform design.</p></div>
-      <div><h3>Fintech backends</h3><p>Wallets, payment flows, e-invoicing, and the security and audit controls around them.</p></div>
-      <div><h3>Cloud and AI foundations</h3><p>Azure AI-900 and AWS Cloud Practitioner certified; R3/Corda blockchain developer.</p></div>
+      <div><h3>Languages and frameworks</h3><p>Java, Spring Boot, C# .NET, Python, Flutter/Dart, Xcode (iOS)</p></div>
+      <div><h3>Data and security</h3><p>REST APIs, Swagger/OpenAPI, MySQL, PostgreSQL, end-to-end encryption protocols</p></div>
+      <div><h3>Cloud</h3><p>Microsoft Azure, Amazon Web Services, Google Cloud Platform</p></div>
+      <div><h3>DevOps and infrastructure</h3><p>Docker, Linux, CI/CD pipelines, microservices architecture</p></div>
     </div>
   </div>
 </section>
@@ -191,7 +232,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
 <section id="about">
   <div class="wrap about">
     <h2>About</h2>
-    <p>I'm Gabriel, a software engineer and enterprise architect based in Nigeria. I turn business requirements into clear technical designs, then build and review the systems that follow from them. Before software, I worked in maritime operations and supply chain, which is where I learned to care about systems that have to work every single day.</p>
+    <p>I'm an enterprise architect, software engineer and Flutter/.NET MAUI mobile developer (iOS and Android) working where complex traditional industries meet digital transformation. My background spans marine engineering, shipping, supply chain, maritime logistics and oil and gas, which gives me a domain-driven view of the business problems I solve.</p>
+    <p>I build secure enterprise applications that scale: from automated bulk data ingestion pipelines for national public sector bodies to mission-critical fintech payment systems, across B2B, B2C and B2G. I enjoy high-impact projects built on cloud architectures, microservices and distributed systems.</p>
     <p><a href="#contact">Get in touch</a> to talk about a project.</p>
   </div>
 </section>
@@ -202,8 +244,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
     <p>The quickest way to reach me is email.</p>
     <p><a class="btn" href="mailto:you@example.com">Send an email</a></p>
     <!-- EDIT: replace you@example.com and the LinkedIn URL -->
-    <!-- EDIT: replace the your-handle / your-profile placeholders -->
-    <p><a href="https://github.com/GarbyX">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a> &nbsp; <a href="https://dev.to/garbyx">dev.to</a> &nbsp; <a href="https://hashnode.com/@your-handle">Hashnode</a> &nbsp; <a href="https://linktr.ee/your-handle">Linktree</a></p>
+    <h3>Profiles and credentials</h3>
+    <ul class="posts">
+      <li><a href="https://github.com/GarbyX">GitHub</a><small>Code and repositories</small></li>
+      <li><a href="https://www.linkedin.com/in/gabriel13/">LinkedIn</a></li>
+      <li><a href="https://dev.to/garbyx">dev.to</a> and <a href="https://garby.hashnode.dev/">Hashnode</a><small>Articles</small></li>
+      <li><a href="https://www.credly.com/users/gabriel-madichie/badges">Credly</a><small>Verified professional certifications</small></li>
+      <li><a href="https://www.cloudskillsboost.google/public_profiles/eceeec99-8a49-43e0-99cf-1ef0aa669035">Google Cloud Skills Boost</a> and <a href="https://me.developers.google.com/u/garby">Google Developer Profile</a></li>
+      <li><a href="https://www.salesforce.com/trailblazer/garbriel">Salesforce Trailblazer</a> and <a href="https://app.pluralsight.com/profile/gabriel-madichie">Pluralsight</a></li>
+      <li><a href="https://community.andela.com/u/ae708fd5">Andela Community</a><small>Mentor</small></li>
+    </ul>
   </div>
 </section>
 </main>
