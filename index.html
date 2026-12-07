@@ -1,12 +1,157 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Madichie | Software Engineer & Enterprise Architect</title>
+<meta name="description" content="Gabriel Madichie is a software engineer and enterprise architect building secure fintech backends and API-first systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F5F4; --ink:#1C2B2E; --muted:#5A6B6E; --teal:#0E5A63;
+  --amber:#E3A33B; --line:#D3DCDA; --white:#FFFFFF;
+  --display:'Bricolage Grotesque',Georgia,serif;
+  --body:'IBM Plex Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header.nav{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:3.5rem}
+.nav strong{font-family:var(--display);font-size:1.1rem}
+.nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--teal)}
+section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0 0 1rem}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700}
+h2{font-size:clamp(1.8rem,4vw,2.4rem)}
+h3{font-size:1.35rem}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+.hero p.lead{font-size:1.25rem;max-width:34rem}
+.btn{display:inline-block;background:var(--teal);color:var(--white);padding:.8rem 1.4rem;border-radius:4px;text-decoration:none;font-weight:500}
+.btn:hover{background:#0A444B}
+.btn.alt{background:transparent;color:var(--teal);border:2px solid var(--teal);margin-left:.5rem}
+.diagram{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:1rem}
+.diagram svg{width:100%;height:auto;display:block}
+.project{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--amber);border-radius:6px;padding:2rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 1.5rem}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:.15rem .8rem;font-size:.9rem;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.skills h3{font-size:1.1rem;color:var(--teal)}
+.skills p{margin:0;color:var(--muted)}
+.about{max-width:42rem}
+footer{padding:2.5rem 0;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr}
+  .nav ul{gap:1rem}
+  .btn.alt{margin:.75rem 0 0}
+}
+</style>
+</head>
 <body>
-<h1>Hello GitWorld</h1>
-<p>This website is hosted with GitHub Pages.</p>
 
+<header class="nav">
+  <div class="wrap">
+    <strong>Gabriel Madichie</strong>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-<p>Brought to you by GarbyX.</p>
+<main>
+<section id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>I design and build systems that move money safely.</h1>
+      <p class="lead">Software engineer and enterprise architect. I work on fintech backends, payment flows, and API-first integrations.</p>
+      <p><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#work">See my work</a></p>
+    </div>
+    <!-- Small architecture sketch: the kind of system I design -->
+    <div class="diagram">
+      <svg viewBox="0 0 420 260" role="img" aria-label="Diagram: client app calls an API gateway, which routes to wallet and payment services, which write to a ledger database">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0E5A63"/></marker></defs>
+        <g font-family="IBM Plex Sans,sans-serif" font-size="14" fill="#1C2B2E" text-anchor="middle">
+          <rect x="10" y="105" width="90" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2"/><text x="55" y="135">Client app</text>
+          <rect x="150" y="105" width="100" height="50" rx="4" fill="#E3A33B" stroke="#1C2B2E" stroke-width="2"/><text x="200" y="135">API gateway</text>
+          <rect x="300" y="30" width="110" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2"/><text x="355" y="60">Wallet service</text>
+          <rect x="300" y="180" width="110" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2"/><text x="355" y="210">Payments</text>
+        </g>
+        <g stroke="#0E5A63" stroke-width="2" fill="none" marker-end="url(#ar)">
+          <path d="M100 130H148"/><path d="M250 120L298 70"/><path d="M250 140L298 190"/>
+        </g>
+        <text x="355" y="128" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="12" fill="#5A6B6E">auth, validation,</text>
+        <text x="355" y="144" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="12" fill="#5A6B6E">audit logging</text>
+      </svg>
+    </div>
+  </div>
+</section>
 
+<section id="work">
+  <div class="wrap">
+    <h2>Work</h2>
+    <article class="project">
+      <h3>Fintech Backend (Node.js)</h3>
+      <!-- EDIT: replace with what the repo actually does: features, auth, database, payment providers, how you tested it -->
+      <p>A backend API for fintech applications, built with Node.js. Add two or three sentences here on what it handles (for example wallets, transactions, or authentication), and the main design decision you are proud of.</p>
+      <ul class="tags" aria-label="Technologies">
+        <li>Node.js</li>
+        <!-- EDIT: add Express, MongoDB, JWT, Docker, etc. as they apply -->
+      </ul>
+      <a class="btn" href="https://github.com/GarbyX/fintech-backend-nodejs">View source on GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <div class="skills">
+      <div><h3>Enterprise architecture</h3><p>Technical design documents, integration patterns, and API-first platform design.</p></div>
+      <div><h3>Fintech backends</h3><p>Wallets, payment flows, e-invoicing, and the security and audit controls around them.</p></div>
+      <div><h3>Cloud and AI foundations</h3><p>Azure AI-900 and AWS Cloud Practitioner certified; R3/Corda blockchain developer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <h2>About</h2>
+    <p>I'm Gabriel, a software engineer and enterprise architect based in Nigeria. I turn business requirements into clear technical designs, then build and review the systems that follow from them. Before software, I worked in maritime operations and supply chain, which is where I learned to care about systems that have to work every single day.</p>
+    <p><a href="#contact">Get in touch</a> to talk about a project.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>The quickest way to reach me is email.</p>
+    <p><a class="btn" href="mailto:you@example.com">Send an email</a></p>
+    <!-- EDIT: replace you@example.com and the LinkedIn URL -->
+    <p><a href="https://github.com/GarbyX">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Gabriel Madichie</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
 
 </body>
 </html>
