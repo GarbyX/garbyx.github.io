@@ -23,9 +23,9 @@ a{color:var(--teal)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 .wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
 header.nav{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5}
-.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:3.5rem}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.25rem 1rem;min-height:3.5rem}
 .nav strong{font-family:var(--display);font-size:1.1rem}
-.nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
+.nav ul{display:flex;flex-wrap:wrap;gap:1.5rem;list-style:none;margin:0;padding:0}
 .nav a{text-decoration:none;color:var(--ink)}
 .nav a:hover{color:var(--teal)}
 section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
@@ -43,6 +43,18 @@ h3{font-size:1.35rem}
 .project{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--amber);border-radius:6px;padding:2rem}
 .tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 1.5rem}
 .tags li{border:1px solid var(--line);border-radius:999px;padding:.15rem .8rem;font-size:.9rem;color:var(--muted)}
+.projects{display:grid;gap:1.25rem}
+.project.small{border-left-width:4px;padding:1.5rem}
+.project.small h3{font-size:1.2rem}
+.project.small p{margin:0 0 .5rem;color:var(--muted)}
+.case{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:2rem;max-width:46rem}
+.case dl{margin:0}
+.case dt{font-family:var(--display);font-weight:700;margin-top:1rem;color:var(--teal)}
+.case dd{margin:.15rem 0 0}
+.posts{list-style:none;padding:0;margin:0;max-width:46rem}
+.posts li{padding:1rem 0;border-bottom:1px solid var(--line)}
+.posts a{font-family:var(--display);font-size:1.2rem;font-weight:500}
+.posts small{display:block;color:var(--muted)}
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
 .skills h3{font-size:1.1rem;color:var(--teal)}
 .skills p{margin:0;color:var(--muted)}
@@ -64,7 +76,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
     <nav aria-label="Main">
       <ul>
         <li><a href="#work">Work</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#case-study">Case study</a></li>
+        <li><a href="#writing">Writing</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -78,7 +91,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
     <div>
       <h1>I design and build systems that move money safely.</h1>
       <p class="lead">Software engineer and enterprise architect. I work on fintech backends, payment flows, and API-first integrations.</p>
-      <p><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#work">See my work</a></p>
+      <p><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="https://linktr.ee/your-handle">Resume</a></p>
     </div>
     <!-- Small architecture sketch: the kind of system I design -->
     <div class="diagram">
@@ -103,16 +116,64 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
 <section id="work">
   <div class="wrap">
     <h2>Work</h2>
-    <article class="project">
-      <h3>Fintech Backend (Node.js)</h3>
-      <!-- EDIT: replace with what the repo actually does: features, auth, database, payment providers, how you tested it -->
-      <p>A backend API for fintech applications, built with Node.js. Add two or three sentences here on what it handles (for example wallets, transactions, or authentication), and the main design decision you are proud of.</p>
-      <ul class="tags" aria-label="Technologies">
-        <li>Node.js</li>
-        <!-- EDIT: add Express, MongoDB, JWT, Docker, etc. as they apply -->
-      </ul>
-      <a class="btn" href="https://github.com/GarbyX/fintech-backend-nodejs">View source on GitHub</a>
-    </article>
+    <div class="projects">
+      <article class="project">
+        <h3>Fintech Backend (Node.js)</h3>
+        <!-- EDIT: replace with what the repo actually does -->
+        <p>A backend API for fintech applications, built with Node.js. Add two or three sentences on what it handles (for example wallets, transactions, or authentication), and the main design decision you are proud of.</p>
+        <ul class="tags" aria-label="Technologies">
+          <li>Node.js</li>
+          <!-- EDIT: add Express, MongoDB, JWT, Docker, etc. -->
+        </ul>
+        <a class="btn" href="https://github.com/GarbyX/fintech-backend-nodejs">View source on GitHub</a>
+      </article>
+
+      <!-- EDIT: three placeholder projects. Change the title, text, tags and link. -->
+      <article class="project small">
+        <h3>Project two</h3>
+        <p>One or two sentences: what problem it solves and your role.</p>
+        <ul class="tags" aria-label="Technologies"><li>Tech</li><li>Tech</li></ul>
+        <a href="https://github.com/GarbyX">View on GitHub</a>
+      </article>
+      <article class="project small">
+        <h3>Project three</h3>
+        <p>One or two sentences: what problem it solves and your role.</p>
+        <ul class="tags" aria-label="Technologies"><li>Tech</li><li>Tech</li></ul>
+        <a href="https://github.com/GarbyX">View on GitHub</a>
+      </article>
+      <article class="project small">
+        <h3>Project four</h3>
+        <p>One or two sentences: what problem it solves and your role.</p>
+        <ul class="tags" aria-label="Technologies"><li>Tech</li><li>Tech</li></ul>
+        <a href="https://github.com/GarbyX">View on GitHub</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="case-study">
+  <div class="wrap">
+    <h2>Case study</h2>
+    <!-- EDIT: pick one LinkedIn post or project and fill in each answer in your own words -->
+    <div class="case">
+      <h3>Project or post title</h3>
+      <dl>
+        <dt>The problem</dt><dd>What was broken, slow, or missing, and for whom?</dd>
+        <dt>What I did</dt><dd>Your role and the main design decisions.</dd>
+        <dt>The result</dt><dd>What changed afterwards. Use real numbers if you can share them.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="writing">
+  <div class="wrap">
+    <h2>Writing</h2>
+    <ul class="posts">
+      <li><a href="https://dev.to/garbyx/scalable-and-resilient-software-architecture-on-aws-38g9">Scalable and Resilient Software Architecture on AWS</a><small>dev.to, February 2024</small></li>
+      <li><a href="https://dev.to/garbyx/a-comprehensive-guide-to-aws-ec2-getting-started-best-practices-and-advanced-tips-n20">A Comprehensive Guide to AWS EC2: Getting Started, Best Practices, and Advanced Tips</a><small>dev.to, January 2024</small></li>
+    </ul>
+    <p>More at <a href="https://dev.to/garbyx">dev.to/garbyx</a> and <a href="https://hashnode.com/@your-handle">Hashnode</a>.</p>
   </div>
 </section>
 
@@ -141,7 +202,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
     <p>The quickest way to reach me is email.</p>
     <p><a class="btn" href="mailto:you@example.com">Send an email</a></p>
     <!-- EDIT: replace you@example.com and the LinkedIn URL -->
-    <p><a href="https://github.com/GarbyX">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></p>
+    <!-- EDIT: replace the your-handle / your-profile placeholders -->
+    <p><a href="https://github.com/GarbyX">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a> &nbsp; <a href="https://dev.to/garbyx">dev.to</a> &nbsp; <a href="https://hashnode.com/@your-handle">Hashnode</a> &nbsp; <a href="https://linktr.ee/your-handle">Linktree</a></p>
   </div>
 </section>
 </main>
