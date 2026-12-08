@@ -1,269 +1,712 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gabriel Madichie | Software Engineer & Enterprise Architect</title>
-<meta name="description" content="Gabriel Madichie is an enterprise architect and software engineer building secure, scalable software for shipping, fintech, edutech and oil and gas.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#F2F5F4; --ink:#1C2B2E; --muted:#5A6B6E; --teal:#0E5A63;
-  --amber:#E3A33B; --line:#D3DCDA; --white:#FFFFFF;
-  --display:'Bricolage Grotesque',Georgia,serif;
-  --body:'IBM Plex Sans',system-ui,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
-a{color:var(--teal)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
-header.nav{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5}
-.nav .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.25rem 1rem;min-height:3.5rem}
-.nav strong{font-family:var(--display);font-size:1.1rem}
-.nav ul{display:flex;flex-wrap:wrap;gap:1.5rem;list-style:none;margin:0;padding:0}
-.nav a{text-decoration:none;color:var(--ink)}
-.nav a:hover{color:var(--teal)}
-section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
-h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0 0 1rem}
-h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700}
-h2{font-size:clamp(1.8rem,4vw,2.4rem)}
-h3{font-size:1.35rem}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
-.hero p.lead{font-size:1.25rem;max-width:34rem}
-.btn{display:inline-block;background:var(--teal);color:var(--white);padding:.8rem 1.4rem;border-radius:4px;text-decoration:none;font-weight:500}
-.btn:hover{background:#0A444B}
-.btn.alt{background:transparent;color:var(--teal);border:2px solid var(--teal);margin-left:.5rem}
-.diagram{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:1rem}
-.diagram svg{width:100%;height:auto;display:block}
-.project{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--amber);border-radius:6px;padding:2rem}
-.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 1.5rem}
-.tags li{border:1px solid var(--line);border-radius:999px;padding:.15rem .8rem;font-size:.9rem;color:var(--muted)}
-.projects{display:grid;gap:1.25rem}
-.project.small{border-left-width:4px;padding:1.5rem}
-.project.small h3{font-size:1.2rem}
-.project.small p{margin:0 0 .5rem;color:var(--muted)}
-.case{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:2rem;max-width:46rem}
-.case dl{margin:0}
-.case dt{font-family:var(--display);font-weight:700;margin-top:1rem;color:var(--teal)}
-.case dd{margin:.15rem 0 0}
-.case ul{margin:.4rem 0 0;padding-left:1.25rem}
-.case li{margin:.25rem 0}
-.posts{list-style:none;padding:0;margin:0;max-width:46rem}
-.posts li{padding:1rem 0;border-bottom:1px solid var(--line)}
-.posts a{font-family:var(--display);font-size:1.2rem;font-weight:500}
-.posts small{display:block;color:var(--muted)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
-.skills h3{font-size:1.1rem;color:var(--teal)}
-.skills p{margin:0;color:var(--muted)}
-.about{max-width:42rem}
-footer{padding:2.5rem 0;color:var(--muted);font-size:.95rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
-@media (max-width:760px){
-  .hero{grid-template-columns:1fr}
-  .nav ul{gap:1rem}
-  .btn.alt{margin:.75rem 0 0}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Madichie | Software Engineer & Enterprise Architect</title>
+  <meta name="description"
+    content="Gabriel Madichie is an enterprise architect and software engineer building secure, scalable software for shipping, fintech, edutech and oil and gas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --paper: #F2F5F4;
+      --ink: #1C2B2E;
+      --muted: #5A6B6E;
+      --teal: #0E5A63;
+      --amber: #E3A33B;
+      --line: #D3DCDA;
+      --white: #FFFFFF;
+      --display: 'Bricolage Grotesque', Georgia, serif;
+      --body: 'IBM Plex Sans', system-ui, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 1.0625rem/1.65 var(--body)
+    }
+
+    a {
+      color: var(--teal)
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--amber);
+      outline-offset: 3px
+    }
+
+    .wrap {
+      max-width: 62rem;
+      margin: 0 auto;
+      padding: 0 1.5rem
+    }
+
+    header.nav {
+      position: sticky;
+      top: 0;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+      z-index: 5
+    }
+
+    .nav .wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .25rem 1rem;
+      min-height: 3.5rem
+    }
+
+    .nav strong {
+      font-family: var(--display);
+      font-size: 1.1rem
+    }
+
+    .nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--ink)
+    }
+
+    .nav a:hover {
+      color: var(--teal)
+    }
+
+    section {
+      padding: 4.5rem 0;
+      border-bottom: 1px solid var(--line)
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--display);
+      line-height: 1.1;
+      margin: 0 0 1rem
+    }
+
+    h1 {
+      font-size: clamp(2.6rem, 7vw, 4.6rem);
+      font-weight: 700
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 4vw, 2.4rem)
+    }
+
+    h3 {
+      font-size: 1.35rem
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 3rem;
+      align-items: center
+    }
+
+    .hero p.lead {
+      font-size: 1.25rem;
+      max-width: 34rem
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--teal);
+      color: var(--white);
+      padding: .8rem 1.4rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500
+    }
+
+    .btn:hover {
+      background: #0A444B
+    }
+
+    .btn.alt {
+      background: transparent;
+      color: var(--teal);
+      border: 2px solid var(--teal);
+      margin-left: .5rem
+    }
+
+    .diagram {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 1rem
+    }
+
+    .diagram svg {
+      width: 100%;
+      height: auto;
+      display: block
+    }
+
+    .project {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-left: 6px solid var(--amber);
+      border-radius: 6px;
+      padding: 2rem
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.5rem
+    }
+
+    .tags li {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: .15rem .8rem;
+      font-size: .9rem;
+      color: var(--muted)
+    }
+
+    .projects {
+      display: grid;
+      gap: 1.25rem
+    }
+
+    .project.small {
+      border-left-width: 4px;
+      padding: 1.5rem
+    }
+
+    .project.small h3 {
+      font-size: 1.2rem
+    }
+
+    .project.small p {
+      margin: 0 0 .5rem;
+      color: var(--muted)
+    }
+
+    .case {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 2rem;
+      max-width: 46rem
+    }
+
+    .case dl {
+      margin: 0
+    }
+
+    .case dt {
+      font-family: var(--display);
+      font-weight: 700;
+      margin-top: 1rem;
+      color: var(--teal)
+    }
+
+    .case dd {
+      margin: .15rem 0 0
+    }
+
+    .case ul {
+      margin: .4rem 0 0;
+      padding-left: 1.25rem
+    }
+
+    .case li {
+      margin: .25rem 0
+    }
+
+    .posts {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-width: 46rem
+    }
+
+    .posts li {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--line)
+    }
+
+    .posts a {
+      font-family: var(--display);
+      font-size: 1.2rem;
+      font-weight: 500
+    }
+
+    .posts small {
+      display: block;
+      color: var(--muted)
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: 1.5rem
+    }
+
+    .gallery figure {
+      margin: 0;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden
+    }
+
+    .gallery a {
+      display: block;
+      text-decoration: none;
+      color: inherit
+    }
+
+    .gallery .shot {
+      position: relative;
+      aspect-ratio: 16/10;
+      background: #DDE6E4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-family: var(--display);
+      padding: 1rem;
+      text-align: center
+    }
+
+    .gallery .shot img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top
+    }
+
+    .gallery .cert img {
+      object-fit: contain;
+      background: #fff
+    }
+
+    .gallery figcaption {
+      padding: .75rem 1rem;
+      font-size: .95rem;
+      color: var(--muted)
+    }
+
+    @media (max-width:900px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media (max-width:560px) {
+      .gallery {
+        grid-template-columns: 1fr
+      }
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      gap: 2rem
+    }
+
+    .skills h3 {
+      font-size: 1.1rem;
+      color: var(--teal)
+    }
+
+    .skills p {
+      margin: 0;
+      color: var(--muted)
+    }
+
+    .about {
+      max-width: 42rem
+    }
+
+    footer {
+      padding: 2.5rem 0;
+      color: var(--muted);
+      font-size: .95rem
+    }
+
+    footer .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: space-between
+    }
+
+    @media (max-width:760px) {
+      .hero {
+        grid-template-columns: 1fr
+      }
+
+      .nav ul {
+        gap: 1rem
+      }
+
+      .btn.alt {
+        margin: .75rem 0 0
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<header class="nav">
-  <div class="wrap">
-    <strong>Gabriel Madichie</strong>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#case-study">Case study</a></li>
-        <li><a href="#writing">Writing</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main>
-<section id="top">
-  <div class="wrap hero">
-    <div>
-      <h1>I build software for various industries: shipping, fintech, edutech, oil and gas.</h1>
-      <p class="lead">Enterprise Architect, Software Engineer and Flutter/.NET MAUI developer (iOS and Android). I work on fintech projects, maritime/supply chain management applications, payment flows, AI and API-first integrations. My maritime and supply chain roots shape how I design corporate systems that scale and stay secure.</p>
-      <p><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="https://www.linkedin.com/in/gabriel13/">LinkedIn</a></p>
-    </div>
-    <!-- Small architecture sketch: the kind of system I design -->
-    <div class="diagram">
-      <svg viewBox="0 0 420 260" role="img" aria-label="Diagram: client app calls an API gateway, which routes to wallet and payment services, which write to a ledger database">
-        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0E5A63"/></marker></defs>
-        <g font-family="IBM Plex Sans,sans-serif" font-size="14" fill="#1C2B2E" text-anchor="middle">
-          <rect x="10" y="105" width="90" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2"/><text x="55" y="135">Client app</text>
-          <rect x="150" y="105" width="100" height="50" rx="4" fill="#E3A33B" stroke="#1C2B2E" stroke-width="2"/><text x="200" y="135">API gateway</text>
-          <rect x="300" y="30" width="110" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2"/><text x="355" y="60">Wallet service</text>
-          <rect x="300" y="180" width="110" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2"/><text x="355" y="210">Payments</text>
-        </g>
-        <g stroke="#0E5A63" stroke-width="2" fill="none" marker-end="url(#ar)">
-          <path d="M100 130H148"/><path d="M250 120L298 70"/><path d="M250 140L298 190"/>
-        </g>
-        <text x="355" y="128" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="12" fill="#5A6B6E">auth, validation,</text>
-        <text x="355" y="144" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="12" fill="#5A6B6E">audit logging</text>
-      </svg>
-    </div>
-  </div>
-</section>
-
-<section id="work">
-  <div class="wrap">
-    <h2>Work</h2>
-    <div class="projects">
-      <article class="project">
-        <h3>Fintech Backend (Node.js)</h3>
-        <!-- EDIT: replace with what the repo actually does -->
-        <p>A backend API for fintech applications, built with Node.js. Add two or three sentences on what it handles (for example wallets, transactions, or authentication), and the main design decision you are proud of.</p>
-        <ul class="tags" aria-label="Technologies">
-          <li>Node.js</li>
-          <!-- EDIT: add Express, MongoDB, JWT, Docker, etc. -->
+  <header class="nav">
+    <div class="wrap">
+      <strong>Gabriel Madichie</strong>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#case-study">Case study</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-        <a class="btn" href="https://github.com/GarbyX/fintech-backend-nodejs">View source on GitHub</a>
-      </article>
+      </nav>
+    </div>
+  </header>
 
-      
-      <article class="project">
-        <h3>Lagos Port Cargo Pipeline</h3>
-        <p>A real-time vessel tracking and multimodal logistics dashboard for Apapa and Tin Can Island ports in Lagos. It shows vessels by berth stage, delay holds, live cargo discharge in TEU, and a harbor map, with data from Firestore, Supabase and a live WebSocket feed. It draws on my earlier career in maritime operations and supply chain.</p>
-        <ul class="tags" aria-label="Technologies">
-          <li>Firestore</li>
-          <li>Supabase</li>
-          <li>WebSockets</li>
-          <li>Vercel</li>
-          <!-- EDIT: add your frontend framework and anything else you used -->
+  <main>
+    <section id="top">
+      <div class="wrap hero">
+        <div>
+          <h1>I build software for various industries: shipping, fintech, edutech, oil and gas.</h1>
+          <p class="lead">Enterprise Architect, Software Engineer and Flutter/.NET MAUI developer (iOS and Android). My
+            maritime and supply chain roots shape how I design corporate systems that scale and stay secure.</p>
+          <p><a class="btn" href="#contact">Get in touch</a><a class="btn alt"
+              href="https://www.linkedin.com/in/gabriel13/">LinkedIn</a></p>
+        </div>
+        <!-- Small architecture sketch: the kind of system I design -->
+        <div class="diagram">
+          <svg viewBox="0 0 420 260" role="img"
+            aria-label="Diagram: client app calls an API gateway, which routes to wallet and payment services, which write to a ledger database">
+            <defs>
+              <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                <path d="M0 0L10 5L0 10z" fill="#0E5A63" />
+              </marker>
+            </defs>
+            <g font-family="IBM Plex Sans,sans-serif" font-size="14" fill="#1C2B2E" text-anchor="middle">
+              <rect x="10" y="105" width="90" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2" />
+              <text x="55" y="135">Client app</text>
+              <rect x="150" y="105" width="100" height="50" rx="4" fill="#E3A33B" stroke="#1C2B2E" stroke-width="2" />
+              <text x="200" y="135">API gateway</text>
+              <rect x="300" y="30" width="110" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2" />
+              <text x="355" y="60">Wallet service</text>
+              <rect x="300" y="180" width="110" height="50" rx="4" fill="#F2F5F4" stroke="#0E5A63" stroke-width="2" />
+              <text x="355" y="210">Payments</text>
+            </g>
+            <g stroke="#0E5A63" stroke-width="2" fill="none" marker-end="url(#ar)">
+              <path d="M100 130H148" />
+              <path d="M250 120L298 70" />
+              <path d="M250 140L298 190" />
+            </g>
+            <text x="355" y="128" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="12"
+              fill="#5A6B6E">auth, validation,</text>
+            <text x="355" y="144" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="12"
+              fill="#5A6B6E">audit logging</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <h3>Fintech Backend (Node.js)</h3>
+            <!-- EDIT: replace with what the repo actually does -->
+            <p>A backend API for fintech applications, built with Node.js. Add two or three sentences on what it handles
+              (for example wallets, transactions, or authentication), and the main design decision you are proud of.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Node.js</li>
+              <!-- EDIT: add Express, MongoDB, JWT, Docker, etc. -->
+            </ul>
+            <a class="btn" href="https://github.com/GarbyX/fintech-backend-nodejs">View source on GitHub</a>
+          </article>
+
+
+          <article class="project">
+            <h3>Lagos Port Cargo Pipeline</h3>
+            <p>A real-time vessel tracking and multimodal logistics dashboard for Apapa and Tin Can Island ports in
+              Lagos. It shows vessels by berth stage, delay holds, live cargo discharge in TEU, and a harbor map, with
+              data from Firestore, Supabase and a live WebSocket feed. It draws on my earlier career in maritime
+              operations and supply chain.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Firestore</li>
+              <li>Supabase</li>
+              <li>WebSockets</li>
+              <li>Vercel</li>
+              <!-- EDIT: add your frontend framework and anything else you used -->
+            </ul>
+            <a class="btn" href="https://lagos-port-cargo-manager.vercel.app/">View live demo</a>
+            <!-- EDIT: add a "View source" link here if the repo is public -->
+          </article>
+          <article class="project">
+            <h3>NIMIS: Maritime Intelligence &amp; Administration System</h3>
+            <p>A command-center system for Nigeria's maritime domain: maritime domain awareness, automated cabotage and
+              CVFF administration, STCW seafarer verification, ship registry, ISPS/PSC, and MRCC search and rescue
+              incident management.</p>
+            <!-- EDIT: say whether this is a concept, demo or client build, and add tags -->
+            <ul class="tags" aria-label="Technologies">
+              <li>Maritime</li>
+              <li>Public sector</li>
+            </ul>
+            <a class="btn" href="https://imias.vercel.app/">View live demo</a>
+          </article>
+
+          <article class="project small">
+            <h3>Payments Journey Guide</h3>
+            <p>An interactive explainer of how card and bank payments move from clearing to settlement to
+              reconciliation.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Fintech</li>
+              <li>Education</li>
+            </ul>
+            <a href="https://payments-infomatic.vercel.app/">View live demo</a>
+          </article>
+
+          <article class="project small">
+            <h3>Stratos: School Curriculum &amp; Exam Prep</h3>
+            <p>Helps Nigerian secondary schools digitize their own curriculum materials, with optional content updates
+              and premium NERDC compliance subscriptions.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Edutech</li>
+              <li>SaaS</li>
+            </ul>
+            <a href="https://stratos-amber-kappa.vercel.app/">View live demo</a>
+          </article>
+        </div>
+
+        <h3 id="gallery" style="margin-top:3rem">Gallery</h3>
+        <!-- EDIT: add images/payments-guide.png. Until then that tile shows the app name. -->
+        <div class="gallery">
+          <figure>
+            <a href="https://lagos-port-cargo-manager.vercel.app/">
+              <div class="shot">Lagos Port Cargo Pipeline<img src="images/lagos-port-cargo.png"
+                  alt="Screenshot of the Lagos Port Cargo Pipeline dashboard showing vessel tracking, harbor map and cargo status grid"
+                  loading="lazy" onerror="this.remove()"></div>
+            </a>
+            <figcaption>Lagos Port Cargo Pipeline</figcaption>
+          </figure>
+          <figure>
+            <a href="https://imias.vercel.app/">
+              <div class="shot">NIMIS<img src="images/nimis.png"
+                  alt="Screenshot of the NIMIS command dashboard with maritime domain awareness radar" loading="lazy"
+                  onerror="this.remove()"></div>
+            </a>
+            <figcaption>NIMIS: Maritime Intelligence and Administration</figcaption>
+          </figure>
+          <figure>
+            <a href="https://stratos-amber-kappa.vercel.app/">
+              <div class="shot">Stratos<img src="images/stratos.png"
+                  alt="Screenshot of the Stratos Academy curriculum digitization and hosted LMS dashboard"
+                  loading="lazy" onerror="this.remove()"></div>
+            </a>
+            <figcaption>Stratos: Curriculum and Exam Prep</figcaption>
+          </figure>
+          <figure>
+            <a href="https://payments-infomatic.vercel.app/">
+              <div class="shot">Payments Journey Guide<img src="images/payments-guide.png"
+                  alt="Screenshot of the Payments Journey Guide" loading="lazy" onerror="this.remove()"></div>
+            </a>
+            <figcaption>Payments Journey Guide</figcaption>
+          </figure>
+          <figure>
+            <a href="images/sterling-verse.png">
+              <div class="shot"><img src="images/sterling-verse.png"
+                  alt="Screenshot of the Sterling Verse wealth management dashboard with total liquidity, recent ledgers and capital transfer"
+                  loading="lazy"></div>
+            </a>
+            <figcaption>Sterling // Verse: fintech dashboard preview</figcaption>
+          </figure>
+          <figure>
+            <a href="images/azure-ai-fundamentals.jpg">
+              <div class="shot cert"><img src="images/azure-ai-fundamentals.jpg"
+                  alt="Microsoft Certified: Azure AI Fundamentals certificate awarded to Gabriel Madichie on June 22, 2024"
+                  loading="lazy"></div>
+            </a>
+            <figcaption>Microsoft Certified: Azure AI Fundamentals, June 2024</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-study">
+      <div class="wrap">
+        <h2>Case study</h2>
+        <div class="case">
+          <h3>Securing high-frequency inter-bank APIs against replay attacks and payload tampering</h3>
+          <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7503843703770443776/">Read the original post
+              on LinkedIn</a></p>
+          <dl>
+            <dt>The problem</dt>
+            <dd>For high-value, cross-institution REST endpoints, basic OAuth2 tokens are not enough. You need
+              cryptographically verifiable, end-to-end data integrity and strict non-repudiation. This is a zero-trust
+              request validation pipeline that eliminates replay attacks and tampering at scale.</dd>
+
+            <dt>The challenge</dt>
+            <dd>High-frequency financial transactions are exposed to three threats:
+              <ul>
+                <li><strong>Payload tampering:</strong> man-in-the-middle manipulation of high-value data in transit.
+                </li>
+                <li><strong>Replay attacks:</strong> intercepted requests re-submitted to drain accounts or duplicate
+                  transfers.</li>
+                <li><strong>Key compromise:</strong> static signing keys are a long-term security liability.</li>
+              </ul>
+            </dd>
+
+            <dt>The architecture</dt>
+            <dd>
+              <ul>
+                <li><strong>Dynamic HMAC-SHA256 payload signing:</strong> clients build a canonical string from HTTP
+                  method, URI, timestamp, nonce and payload hash, sign it with a shared secret, and send it in the
+                  <code>X-Signature</code>, <code>X-Timestamp</code> and <code>X-Nonce</code> headers.</li>
+                <li><strong>Custom Spring Security filter pipeline:</strong> placed upstream of payload deserialization,
+                  so malicious requests are rejected at the edge.</li>
+                <li><strong>Replay guard:</strong> request timestamps must fall inside a strict 300-second drift window,
+                  and nonces are tracked in a distributed cache to prevent re-execution.</li>
+                <li><strong>Hash verification:</strong> the HMAC digest is re-computed over the raw input stream to
+                  verify payload authenticity.</li>
+                <li><strong>Automated key rotation:</strong> an <code>X-Key-Version</code> header lets active signing
+                  keys switch without downtime or breaking active API clients.</li>
+              </ul>
+            </dd>
+
+            <dt>The result</dt>
+            <dd>Moving from transport-layer security to payload-level cryptographic signatures gives guaranteed
+              end-to-end data integrity and non-repudiation for high-value inter-bank API integrations, without
+              sacrificing latency on high-frequency endpoints.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing">
+      <div class="wrap">
+        <h2>Writing</h2>
+        <ul class="posts">
+          <li><a href="https://dev.to/garbyx/scalable-and-resilient-software-architecture-on-aws-38g9">Scalable and
+              Resilient Software Architecture on AWS</a><small>dev.to, February 2024</small></li>
+          <li><a
+              href="https://dev.to/garbyx/a-comprehensive-guide-to-aws-ec2-getting-started-best-practices-and-advanced-tips-n20">A
+              Comprehensive Guide to AWS EC2: Getting Started, Best Practices, and Advanced Tips</a><small>dev.to,
+              January 2024</small></li>
         </ul>
-        <a class="btn" href="https://lagos-port-cargo-manager.vercel.app/">View live demo</a>
-        <!-- EDIT: add a "View source" link here if the repo is public -->
-      </article>
-      <article class="project">
-        <h3>NIMIS: Maritime Intelligence &amp; Administration System</h3>
-        <p>A command-center system for Nigeria's maritime domain: maritime domain awareness, automated cabotage and CVFF administration, STCW seafarer verification, ship registry, ISPS/PSC, and MRCC search and rescue incident management.</p>
-        <!-- EDIT: say whether this is a concept, demo or client build, and add tags -->
-        <ul class="tags" aria-label="Technologies"><li>Maritime</li><li>Public sector</li></ul>
-        <a class="btn" href="https://imias.vercel.app/">View live demo</a>
-      </article>
+        <p>More at <a href="https://dev.to/garbyx">dev.to/garbyx</a> and <a
+            href="https://garby.hashnode.dev/">garby.hashnode.dev</a>.</p>
+      </div>
+    </section>
 
-      <article class="project small">
-        <h3>Payments Journey Guide</h3>
-        <p>An interactive explainer of how card and bank payments move from clearing to settlement to reconciliation.</p>
-        <ul class="tags" aria-label="Technologies"><li>Fintech</li><li>Education</li></ul>
-        <a href="https://payments-infomatic.vercel.app/">View live demo</a>
-      </article>
+    <section id="skills">
+      <div class="wrap">
+        <h2>Technical skills</h2>
+        <div class="skills">
+          <div>
+            <h3>Languages and frameworks</h3>
+            <p>Java, Spring Boot, C# .NET, Python, Flutter/Dart, Xcode (iOS)</p>
+          </div>
+          <div>
+            <h3>Data and security</h3>
+            <p>REST APIs, Swagger/OpenAPI, MySQL, PostgreSQL, end-to-end encryption protocols</p>
+          </div>
+          <div>
+            <h3>Cloud</h3>
+            <p>Microsoft Azure, Amazon Web Services, Google Cloud Platform</p>
+          </div>
+          <div>
+            <h3>DevOps and infrastructure</h3>
+            <p>Docker, Linux, CI/CD pipelines, microservices architecture</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-      <article class="project small">
-        <h3>Stratos: School Curriculum &amp; Exam Prep</h3>
-        <p>Helps Nigerian secondary schools digitize their own curriculum materials, with optional content updates and premium NERDC compliance subscriptions.</p>
-        <ul class="tags" aria-label="Technologies"><li>Edutech</li><li>SaaS</li></ul>
-        <a href="https://stratos-amber-kappa.vercel.app/">View live demo</a>
-      </article>
+    <section id="about">
+      <div class="wrap about">
+        <h2>About</h2>
+        <p>I'm an enterprise architect, software engineer and Flutter/.NET MAUI mobile developer (iOS and Android)
+          working where complex traditional industries meet digital transformation. My background spans marine
+          engineering, shipping, supply chain, maritime logistics and oil and gas, which gives me a domain-driven view
+          of the business problems I solve.</p>
+        <p>I build secure enterprise applications that scale: from automated bulk data ingestion pipelines for national
+          public sector bodies to mission-critical fintech payment systems, across B2B, B2C and B2G. I enjoy high-impact
+          projects built on cloud architectures, microservices and distributed systems.</p>
+        <p><a href="#contact">Get in touch</a> to talk about a project.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>The quickest way to reach me is email.</p>
+        <p><a class="btn" href="mailto:you@example.com">Send an email</a></p>
+        <!-- EDIT: replace you@example.com and the LinkedIn URL -->
+        <h3>Profiles and credentials</h3>
+        <ul class="posts">
+          <li><a href="https://github.com/GarbyX">GitHub</a><small>Code and repositories</small></li>
+          <li><a href="https://www.linkedin.com/in/gabriel13/">LinkedIn</a></li>
+          <li><a href="https://dev.to/garbyx">dev.to</a> and <a
+              href="https://garby.hashnode.dev/">Hashnode</a><small>Articles</small></li>
+          <li><a href="https://www.credly.com/users/gabriel-madichie/badges">Credly</a><small>Verified professional
+              certifications</small></li>
+          <li><a href="https://www.cloudskillsboost.google/public_profiles/eceeec99-8a49-43e0-99cf-1ef0aa669035">Google
+              Cloud Skills Boost</a> and <a href="https://me.developers.google.com/u/garby">Google Developer Profile</a>
+          </li>
+          <li><a href="https://www.salesforce.com/trailblazer/garbriel">Salesforce Trailblazer</a> and <a
+              href="https://app.pluralsight.com/profile/gabriel-madichie">Pluralsight</a></li>
+          <li><a href="https://community.andela.com/u/ae708fd5">Andela Community</a><small>Mentor</small></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Gabriel Madichie</span>
+      <a href="#top">Back to top</a>
     </div>
-  </div>
-</section>
-
-<section id="case-study">
-  <div class="wrap">
-    <h2>Case study</h2>
-    <div class="case">
-      <h3>Securing high-frequency inter-bank APIs against replay attacks and payload tampering</h3>
-      <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7503843703770443776/">Read the original post on LinkedIn</a></p>
-      <dl>
-        <dt>The problem</dt>
-        <dd>For high-value, cross-institution REST endpoints, basic OAuth2 tokens are not enough. You need cryptographically verifiable, end-to-end data integrity and strict non-repudiation. This is a zero-trust request validation pipeline that eliminates replay attacks and tampering at scale.</dd>
-
-        <dt>The challenge</dt>
-        <dd>High-frequency financial transactions are exposed to three threats:
-          <ul>
-            <li><strong>Payload tampering:</strong> man-in-the-middle manipulation of high-value data in transit.</li>
-            <li><strong>Replay attacks:</strong> intercepted requests re-submitted to drain accounts or duplicate transfers.</li>
-            <li><strong>Key compromise:</strong> static signing keys are a long-term security liability.</li>
-          </ul>
-        </dd>
-
-        <dt>The architecture</dt>
-        <dd>
-          <ul>
-            <li><strong>Dynamic HMAC-SHA256 payload signing:</strong> clients build a canonical string from HTTP method, URI, timestamp, nonce and payload hash, sign it with a shared secret, and send it in the <code>X-Signature</code>, <code>X-Timestamp</code> and <code>X-Nonce</code> headers.</li>
-            <li><strong>Custom Spring Security filter pipeline:</strong> placed upstream of payload deserialization, so malicious requests are rejected at the edge.</li>
-            <li><strong>Replay guard:</strong> request timestamps must fall inside a strict 300-second drift window, and nonces are tracked in a distributed cache to prevent re-execution.</li>
-            <li><strong>Hash verification:</strong> the HMAC digest is re-computed over the raw input stream to verify payload authenticity.</li>
-            <li><strong>Automated key rotation:</strong> an <code>X-Key-Version</code> header lets active signing keys switch without downtime or breaking active API clients.</li>
-          </ul>
-        </dd>
-
-        <dt>The result</dt>
-        <dd>Moving from transport-layer security to payload-level cryptographic signatures gives guaranteed end-to-end data integrity and non-repudiation for high-value inter-bank API integrations, without sacrificing latency on high-frequency endpoints.</dd>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section id="writing">
-  <div class="wrap">
-    <h2>Writing</h2>
-    <ul class="posts">
-      <li><a href="https://dev.to/garbyx/scalable-and-resilient-software-architecture-on-aws-38g9">Scalable and Resilient Software Architecture on AWS</a><small>dev.to, February 2024</small></li>
-      <li><a href="https://dev.to/garbyx/a-comprehensive-guide-to-aws-ec2-getting-started-best-practices-and-advanced-tips-n20">A Comprehensive Guide to AWS EC2: Getting Started, Best Practices, and Advanced Tips</a><small>dev.to, January 2024</small></li>
-    </ul>
-    <p>More at <a href="https://dev.to/garbyx">dev.to/garbyx</a> and <a href="https://garby.hashnode.dev/">garby.hashnode.dev</a>.</p>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="wrap">
-    <h2>Technical skills</h2>
-    <div class="skills">
-      <div><h3>Languages and frameworks</h3><p>Java, Spring Boot, C# .NET, Python, Flutter/Dart, Xcode (iOS)</p></div>
-      <div><h3>Data and security</h3><p>REST APIs, Swagger/OpenAPI, MySQL, PostgreSQL, end-to-end encryption protocols</p></div>
-      <div><h3>Cloud</h3><p>Microsoft Azure, Amazon Web Services, Google Cloud Platform</p></div>
-      <div><h3>DevOps and infrastructure</h3><p>Docker, Linux, CI/CD pipelines, microservices architecture</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="wrap about">
-    <h2>About</h2>
-    <p>I'm an enterprise architect, software engineer and Flutter/.NET MAUI mobile developer (iOS and Android) working where complex traditional industries meet digital transformation. My background spans marine engineering, shipping, supply chain, maritime logistics and oil and gas, which gives me a domain-driven view of the business problems I solve.</p>
-    <p>I build secure enterprise applications that scale: from automated bulk data ingestion pipelines for national public sector bodies to mission-critical fintech payment systems, across B2B, B2C and B2G. I enjoy high-impact projects built on cloud architectures, microservices and distributed systems.</p>
-    <p><a href="#contact">Get in touch</a> to talk about a project.</p>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <p>The quickest way to reach me is email.</p>
-    <p><a class="btn" href="mailto:you@example.com">Send an email</a></p>
-    <!-- EDIT: replace you@example.com and the LinkedIn URL -->
-    <h3>Profiles and credentials</h3>
-    <ul class="posts">
-      <li><a href="https://github.com/GarbyX">GitHub</a><small>Code and repositories</small></li>
-      <li><a href="https://www.linkedin.com/in/gabriel13/">LinkedIn</a></li>
-      <li><a href="https://dev.to/garbyx">dev.to</a> and <a href="https://garby.hashnode.dev/">Hashnode</a><small>Articles</small></li>
-      <li><a href="https://www.credly.com/users/gabriel-madichie/badges">Credly</a><small>Verified professional certifications</small></li>
-      <li><a href="https://www.cloudskillsboost.google/public_profiles/eceeec99-8a49-43e0-99cf-1ef0aa669035">Google Cloud Skills Boost</a> and <a href="https://me.developers.google.com/u/garby">Google Developer Profile</a></li>
-      <li><a href="https://www.salesforce.com/trailblazer/garbriel">Salesforce Trailblazer</a> and <a href="https://app.pluralsight.com/profile/gabriel-madichie">Pluralsight</a></li>
-      <li><a href="https://community.andela.com/u/ae708fd5">Andela Community</a><small>Mentor</small></li>
-    </ul>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 Gabriel Madichie</span>
-    <a href="#top">Back to top</a>
-  </div>
-</footer>
+  </footer>
 
 </body>
+
 </html>
