@@ -1,4 +1,4 @@
-# garbyx.github.
+# garbyx.github.io
 
 Personal Portfolio website. 
 
